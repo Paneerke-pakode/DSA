@@ -1,4 +1,5 @@
-name: Sync Leetcode
+
+name: Sync LeetCode
 
 on:
   workflow_dispatch:
@@ -10,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Sync
+      - name: Sync LeetCode Submissions
         uses: joshcai/leetcode-sync@v1.7
         with:
           github-token: ${{ github.token }}
